@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biodata pribadi M. Hilman Maulana">
+  <title>M. Hilman Maulana | Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--gold:#f4c76b;--cream:#f7f1e5;--muted:#b9b5ad;--bg:#080b0a;--panel:rgba(20,25,22,.82)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;color:var(--cream);background:var(--bg);min-height:100vh;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 15% 15%,#31402b 0,transparent 36%),radial-gradient(ellipse at 90% 75%,#392d18 0,transparent 32%),linear-gradient(135deg,#080b0a,#101510 55%,#080908)}
+    body:after{content:"";position:fixed;inset:0;z-index:-2;opacity:.12;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+    .money{position:fixed;z-index:-1;pointer-events:none;font-size:clamp(3rem,8vw,7rem);font-weight:700;color:#a9bd8b;opacity:.075;filter:blur(.4px);transform:rotate(-22deg);font-family:'Space Grotesk'}
+    .m1{top:13%;left:-2%}.m2{top:56%;right:-3%;transform:rotate(18deg)}.m3{bottom:4%;left:20%;font-size:4rem;transform:rotate(12deg)}
+    .wrap{width:min(1100px,92%);margin:auto}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;color:var(--muted);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+    .brand{color:var(--gold);font-family:'Space Grotesk';font-weight:700;letter-spacing:.08em}
+    .navtag{border:1px solid #ffffff25;border-radius:30px;padding:9px 15px}
+    .hero{min-height:72vh;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;padding:55px 0 75px}
+    .eyebrow{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;font-weight:700;margin-bottom:22px}
+    h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(3.1rem,7.5vw,6.5rem);line-height:.98;letter-spacing:-.065em;margin-bottom:24px}
+    h1 span{color:var(--gold);display:block}
+    .intro{max-width:550px;color:#c7c4bb;font-size:1.05rem;line-height:1.85}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+    .btn{display:inline-block;text-decoration:none;padding:13px 20px;border-radius:7px;font-weight:700;font-size:.88rem;transition:.25s}
+    .primary{background:var(--gold);color:#17150f}.primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px #f4c76b30}
+    .secondary{border:1px solid #ffffff35;color:var(--cream)}.secondary:hover{border-color:var(--gold);color:var(--gold)}
+    .profile-card{position:relative;border:1px solid #f4c76b55;border-radius:22px;padding:32px;background:linear-gradient(145deg,rgba(244,199,107,.13),rgba(18,25,19,.8) 48%,rgba(255,255,255,.025));box-shadow:0 25px 80px #0008;overflow:hidden}
+    .profile-card:before{content:"$";position:absolute;right:-15px;top:-65px;font-family:'Space Grotesk';font-size:19rem;line-height:1;color:#f4c76b0b}
+    .avatar{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#f4c76b,#9c7330);color:#17150f;font-family:'Space Grotesk';font-size:2rem;font-weight:700;border:5px solid #ffffff15;margin-bottom:25px}
+    .card-label{font-size:.72rem;color:var(--gold);letter-spacing:.2em;text-transform:uppercase}
+    .profile-card h2{font:600 1.7rem 'Space Grotesk';margin:9px 0 7px}
+    .profile-card p{color:var(--muted);font-size:.9rem}
+    .mini-line{height:1px;background:#ffffff20;margin:24px 0}
+    .stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .stat strong{display:block;font:600 1.6rem 'Space Grotesk';color:var(--gold)}
+    .stat small{color:var(--muted)}
+    section{padding:65px 0}
+    .section-head{margin-bottom:30px}
+    .section-head small{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+    .section-head h2{font:600 clamp(2rem,4vw,3rem) 'Space Grotesk';margin-top:10px;letter-spacing:-.04em}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .info{padding:24px;border:1px solid #ffffff1c;border-radius:14px;background:var(--panel);backdrop-filter:blur(12px);min-height:145px}
+    .info .icon{font-size:1.35rem;margin-bottom:17px}
+    .info span{display:block;color:var(--muted);font-size:.78rem;margin-bottom:7px}
+    .info strong{font:600 1.1rem 'Space Grotesk'}
+    .quote{border:1px solid #f4c76b55;border-radius:20px;padding:clamp(28px,5vw,55px);background:linear-gradient(120deg,#d4a64a17,#ffffff05);text-align:center}
+    .quote-mark{font:4rem Georgia;color:var(--gold);line-height:.8}
+    .quote h2{font:600 clamp(1.5rem,3.6vw,2.6rem) 'Space Grotesk';line-height:1.35;max-width:800px;margin:20px auto}
+    .quote p{color:var(--muted);line-height:1.8;max-width:680px;margin:auto}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}
+    .value{padding:22px 20px;border-left:2px solid var(--gold);background:#ffffff08}
+    .value h3{font:600 1.05rem 'Space Grotesk';margin-bottom:8px}
+    .value p{font-size:.88rem;line-height:1.7;color:var(--muted)}
+    footer{padding:30px 0 45px;border-top:1px solid #ffffff18;color:var(--muted);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:.82rem}
+    footer b{color:var(--gold);font-weight:600}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;gap:35px;padding-top:35px}.profile-card{max-width:480px}.grid,.values{grid-template-columns:1fr 1fr}nav{padding:20px 0}.hero{min-height:auto}}
+    @media(max-width:480px){.grid,.values{grid-template-columns:1fr}.navtag{font-size:.68rem}.intro{font-size:.96rem}.profile-card{padding:25px}}
+  </style>
+</head>
+<body>
+  <div class="money m1">$100</div><div class="money m2">$100</div><div class="money m3">＄</div>
+  <div class="wrap">
+    <nav><div class="brand">HM. / PROFILE</div><div class="navtag">Personal website · 2026</div></nav>
+    <main>
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Welcome to my world</div>
+          <h1>M. Hilman <span>Maulana.</span></h1>
+          <p class="intro">Seorang pelajar yang punya mimpi besar, menyukai dunia otomotif, dan percaya bahwa setiap proses punya cerita. Terus belajar, tetap rendah hati, serta menikmati setiap nikmat yang Tuhan berikan.</p>
+          <div class="actions">
+            <a class="btn primary" href="#biodata">Kenali Saya ↓</a>
+            <a class="btn secondary" href="#prinsip">Prinsip Hidup</a>
+          </div>
+        </div>
+        <aside class="profile-card">
+          <div class="avatar">HM</div>
+          <div class="card-label">The person behind the dream</div>
+          <h2>M. Hilman Maulana</h2>
+          <p>Student · 12 TKJ</p>
+          <div class="mini-line"></div>
+          <div class="stats">
+            <div class="stat"><strong>17</strong><small>Tahun</small></div>
+            <div class="stat"><strong>∞</strong><small>Big dreams</small></div>
+          </div>
+        </aside>
+      </div>
+
+      <section id="biodata">
+        <div class="section-head"><small>01 / About me</small><h2>Sedikit Tentang Saya</h2></div>
+        <div class="grid">
+          <article class="info"><div class="icon">👤</div><span>Nama lengkap</span><strong>M. Hilman Maulana</strong></article>
+          <article class="info"><div class="icon">🎓</div><span>Kelas</span><strong>12 TKJ</strong></article>
+          <article class="info"><div class="icon">🎂</div><span>Umur</span><strong>17 Tahun</strong></article>
+          <article class="info"><div class="icon">✈️</div><span>Cita-cita</span><strong>Menjadi Pilot</strong></article>
+          <article class="info"><div class="icon">🏁</div><span>Hobi</span><strong>Racing</strong></article>
+          <article class="info"><div class="icon">🌟</div><span>Mindset</span><strong>Dream big, stay humble</strong></article>
+        </div>
+      </section>
+
+      <section id="prinsip">
+        <div class="section-head"><small>02 / Life principles</small><h2>Iman, Syukur & Perjalanan</h2></div>
+        <div class="quote">
+          <div class="quote-mark">“</div>
+          <h2>Kejar mimpi setinggi langit, tetapi jangan pernah lupa untuk bersujud kepada Tuhan.</h2>
+          <p>Hidup bukan hanya tentang seberapa banyak yang kita miliki, tetapi seberapa besar rasa syukur kita atas setiap nikmat yang telah diberikan. Tetap bertakwa dalam setiap langkah, berusaha dengan sungguh-sungguh, dan percaya bahwa rencana Tuhan selalu punya alasan terbaik.</p>
+        </div>
+        <div class="values">
+          <article class="value"><h3>01 — Bertakwa</h3><p>Jadikan Tuhan sebagai tujuan dalam setiap langkah. Jangan sampai kesuksesan membuat kita lupa kepada-Nya.</p></article>
+          <article class="value"><h3>02 — Bersyukur</h3><p>Nikmati setiap proses dan hargai hal-hal kecil. Tidak semua nikmat harus berupa materi.</p></article>
+          <article class="value"><h3>03 — Terus Berusaha</h3><p>Mimpi menjadi pilot dimulai dari disiplin, doa, keberanian, dan kemauan untuk terus belajar.</p></article>
+        </div>
+      </section>
+    </main>
+    <footer><span>© 2026 <b>M. Hilman Maulana</b> · Personal Profile</span><span>“Stay humble. Be grateful. Keep flying.”</span></footer>
+  </div>
+</body>
+</html>
